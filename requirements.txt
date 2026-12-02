@@ -1,0 +1,16 @@
+langgraph>=0.2
+requests>=2.31
+python-dotenv>=1.0
+gradio[oauth]>=4.0   # only needed for app.py (the HF Space); [oauth] enables the login button
+pandas>=2.0
+numpy>=1.26
+openpyxl>=3.1
+pypdf>=4.0
+python-docx>=1.1     # docx fallback loader
+ddgs>=9.0            # DuckDuckGo search
+huggingface_hub>=0.24  # scripts/fetch_files_from_gaia.py
+youtube-transcript-api>=1.0  # optional: captions (often blocked from cloud IPs)
+# LlamaIndex, as a document LOADER only (PDF, DOCX). read_file falls back to pypdf / python-docx without it.
+llama-index-readers-file>=0.4
+docx2txt>=0.8
+pytest>=8.0
